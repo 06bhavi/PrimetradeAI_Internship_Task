@@ -1,0 +1,30 @@
+2026-03-28 11:47:53 | DEBUG    | trading_bot | client.__init__ | Initializing Binance Client for Futures Testnet...
+2026-03-28 11:47:56 | INFO     | trading_bot | client.__init__ | Binance Futures Testnet Client initialized successfully.
+2026-03-28 11:49:20 | DEBUG    | trading_bot | client.__init__ | Initializing Binance Client for Futures Testnet...
+2026-03-28 11:49:21 | INFO     | trading_bot | client.__init__ | Binance Futures Testnet Client initialized successfully.
+2026-03-28 11:49:21 | DEBUG    | trading_bot | orders.place_futures_order | Preparing to send order request to Binance Futures: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-28 11:49:22 | ERROR    | trading_bot | orders.place_futures_order | Failed to place order | BinanceAPIException: Code 401 - API-key format invalid.
+2026-03-28 11:49:56 | DEBUG    | trading_bot | client.__init__ | Initializing Binance Client for Futures Testnet...
+2026-03-28 11:49:57 | INFO     | trading_bot | client.__init__ | Binance Futures Testnet Client initialized successfully.
+2026-03-28 11:49:57 | DEBUG    | trading_bot | orders.place_futures_order | Preparing to send order request to Binance Futures: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-28 11:49:58 | ERROR    | trading_bot | orders.place_futures_order | Failed to place order | BinanceAPIException: Code 400 - Timestamp for this request was 1000ms ahead of the server's time.
+2026-03-28 11:50:38 | DEBUG    | trading_bot | client.__init__ | Initializing Binance Client for Futures Testnet...
+2026-03-28 11:50:39 | INFO     | trading_bot | client.__init__ | Binance Futures Testnet Client initialized successfully.
+2026-03-28 11:50:39 | DEBUG    | trading_bot | orders.place_futures_order | Preparing to send order request to Binance Futures: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-28 11:50:40 | ERROR    | trading_bot | orders.place_futures_order | Failed to place order | BinanceAPIException: Code 400 - Timestamp for this request was 1000ms ahead of the server's time.
+2026-03-28 11:52:36 | DEBUG    | trading_bot | client.__init__ | Initializing Binance Client for Futures Testnet...
+2026-03-28 11:52:37 | INFO     | trading_bot | client.__init__ | Binance Futures Testnet Client initialized successfully.
+2026-03-28 11:52:37 | DEBUG    | trading_bot | orders.place_futures_order | Preparing to send order request to Binance Futures: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-03-28 11:52:39 | INFO     | trading_bot | orders.place_futures_order | Order successfully placed! OrderID: 13001410872, Status: NEW, ExecutedQty: 0.000, AvgPrice: 0.00
+2026-03-28 11:53:41 | DEBUG    | trading_bot | client.__init__ | Initializing Binance Client for Futures Testnet...
+2026-03-28 11:53:44 | INFO     | trading_bot | client.__init__ | Binance Futures Testnet Client initialized successfully.
+2026-03-28 11:53:44 | DEBUG    | trading_bot | orders.place_futures_order | Preparing to send order request to Binance Futures: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 90000.0, 'timeInForce': 'GTC'}
+2026-03-28 11:53:45 | INFO     | trading_bot | orders.place_futures_order | Order successfully placed! OrderID: 13001412321, Status: NEW, ExecutedQty: 0.000, AvgPrice: 0.00
+2026-03-28 11:59:17 | DEBUG    | trading_bot | client.__init__ | Initializing Binance Client for Futures Testnet...
+2026-03-28 11:59:19 | INFO     | trading_bot | client.__init__ | Binance Futures Testnet Client initialized successfully.
+2026-03-28 11:59:19 | DEBUG    | trading_bot | orders.place_futures_order | Preparing to send order request to Binance Futures: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 4000.0, 'timeInForce': 'GTC'}
+2026-03-28 11:59:20 | ERROR    | trading_bot | orders.place_futures_order | Failed to place order | BinanceAPIException: Code 400 - Limit price can't be lower than 63108.77.
+2026-03-28 11:59:52 | DEBUG    | trading_bot | client.__init__ | Initializing Binance Client for Futures Testnet...
+2026-03-28 11:59:53 | INFO     | trading_bot | client.__init__ | Binance Futures Testnet Client initialized successfully.
+2026-03-28 11:59:53 | DEBUG    | trading_bot | orders.place_futures_order | Preparing to send order request to Binance Futures: {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.01, 'price': 75000.0, 'timeInForce': 'GTC'}
+2026-03-28 11:59:54 | INFO     | trading_bot | orders.place_futures_order | Order successfully placed! OrderID: 13001422113, Status: NEW, ExecutedQty: 0.000, AvgPrice: 0.00
